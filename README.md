@@ -4,6 +4,7 @@ A curated list of AI tools for music composition, generation, and analysis.
 
 ## AI music generators
 
+- [RapVideo AI Music Video Generator](https://rapvideo.si/ai-music-video-generator) - Online AI rap song and synced music video generator for hip-hop creators.
 - [Suno](https://suno.com/) - An AI music generator that creates full songs with vocals from text prompts or lyrics.
 - [Udio](https://www.udio.com/) - An AI music generator for creating songs with vocals from text prompts.
 - [Flow Music](https://www.flowmusic.app/) - An AI music studio by Google for creating, remixing, and sharing songs by chatting with an AI producer.
