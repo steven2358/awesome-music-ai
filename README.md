@@ -24,6 +24,8 @@ A curated list of AI tools for music composition, generation, and analysis.
 - [Lyria 3](https://gemini.google.com/music) - An AI music generator by Google.
 - [ACE-Step](https://acemusic.ai/) - An open-source model for generating music locally on Mac, AMD, Intel, and CUDA devices. [#opensource](https://github.com/ace-step/ACE-Step-1.5)
 - [RAVE](https://github.com/acids-ircam/RAVE) - A model for real-time neural audio synthesis and timbre transfer. #opensource
+- [Name in Tune](https://nameintune.com/) - Creates personalized English song gifts from names and memories, with editable lyrics and paid MP3/WAV downloads.
+
 
 ## AI music analysis
 
