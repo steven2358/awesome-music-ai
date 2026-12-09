@@ -10,6 +10,7 @@ A curated list of AI tools for music composition, generation, and analysis.
 - [Sonauto](https://sonauto.ai) - AI music generator with lyrics.
 - [Mureka](https://www.mureka.ai/) - An AI music generator for creating songs, lyrics, and instrumentals from text prompts or reference audio.
 - [Minimax Audio](https://www.minimax.io/audio/music) - AI music generator.
+- [USONG](https://usong.app/) - Mobile-first AI song maker and voice cover app for creating original songs sung in your own voice (free custom voice setup, starter & daily check-in credits).
 - [Mubert](https://mubert.com) - AI music generator.
 - [Tempolor](https://www.tempolor.com) - AI music generator for royalty-free tracks.
 - [Beatoven](https://www.beatoven.ai) - Create original background music.
