@@ -27,6 +27,7 @@ A curated list of AI tools for music composition, generation, and analysis.
 
 ## AI music analysis
 
+- [IsThisSong.ai](https://isthissong.ai/) - Browser-local AI song checker for screening AI-generated music and inspecting audio metadata without uploading files, paired with open 51,717-track research. [#opensource](https://github.com/isthis-labs/ai-music-fakeprint-cli)
 - [Sonoteller](https://sonoteller.ai/) - Song analysis, lyrics analysis and music analysis.
 - [MuScriptor](https://github.com/muscriptor/muscriptor) - A model by Kyutai and Mirelo for transcribing multi-instrument recordings into MIDI and sheet music. #opensource
 
