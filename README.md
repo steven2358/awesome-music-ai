@@ -34,6 +34,7 @@ A curated list of AI tools for music composition, generation, and analysis.
 
 - [LANDR](https://www.landr.com/) - Samples, plugins, distribution and AI mastering engine.
 - [Moises](https://moises.ai/) - An AI app for separating songs into stems, detecting chords, transcribing lyrics, and changing tempo or pitch.
+- [Duostem](https://duostem.app/) - Browser-based AI vocal remover and 4-stem splitter powered by Demucs (`htdemucs`), with client-side BPM and song key detection.
 
 ## AI in the DAW
 
