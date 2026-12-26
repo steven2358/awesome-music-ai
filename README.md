@@ -6,6 +6,7 @@ A curated list of AI tools for music composition, generation, and analysis.
 
 - [Suno](https://suno.com/) - An AI music generator that creates full songs with vocals from text prompts or lyrics.
 - [Udio](https://www.udio.com/) - An AI music generator for creating songs with vocals from text prompts.
+- [VocalMe](https://vocalme.app/) - AI Music Generator that turns a prompt or your lyrics into full songs with vocals. VocalMe
 - [Flow Music](https://www.flowmusic.app/) - An AI music studio by Google for creating, remixing, and sharing songs by chatting with an AI producer.
 - [Sonauto](https://sonauto.ai) - AI music generator with lyrics.
 - [Mureka](https://www.mureka.ai/) - An AI music generator for creating songs, lyrics, and instrumentals from text prompts or reference audio.
