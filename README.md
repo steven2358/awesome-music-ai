@@ -29,6 +29,7 @@ A curated list of AI tools for music composition, generation, and analysis.
 
 - [Sonoteller](https://sonoteller.ai/) - Song analysis, lyrics analysis and music analysis.
 - [MuScriptor](https://github.com/muscriptor/muscriptor) - A model by Kyutai and Mirelo for transcribing multi-instrument recordings into MIDI and sheet music. #opensource
+- [vibe-embed](https://huggingface.co/Divi19/vibe-embed) - Open text-to-music retrieval model (35 MB audio + 664 MB search ONNX, Apache-2.0) that runs on CPU, with a GPU teacher ([vibe-embed-teacher](https://huggingface.co/Divi19/vibe-embed-teacher)) and an AudioMuse-AI plugin. #opensource
 
 ## AI music processors
 
