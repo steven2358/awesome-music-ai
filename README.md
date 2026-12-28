@@ -18,6 +18,7 @@ A curated list of AI tools for music composition, generation, and analysis.
 - [Eleven Labs Music](https://elevenlabs.io/music) - AI music generator.
 - [Soundverse](https://www.soundverse.ai/?tool=ai-song-generator) - AI music generator.
 - [Boomy](https://boomy.com/) - An AI music generator for creating songs from a chosen genre or mood and releasing them to streaming services.
+- [TributeSongGift](https://tributesonggift.com/) - A web studio for creating personalized tribute songs with preset synthetic vocals, synced 1080p photo lyric videos, and printable 300 DPI QR keepsake posters.
 - [gabotechs/MusicGPT](https://github.com/gabotechs/MusicGPT) - Generate music based on natural language prompts using LLMs running locally. #opensource
 - [AIVA](https://www.aiva.ai/) - Personal AI music generation assistant.
 - [YuE](https://map-yue.github.io) - A series of open-source foundation models designed for music generation. [#opensource](https://github.com/multimodal-art-projection/YuE)
