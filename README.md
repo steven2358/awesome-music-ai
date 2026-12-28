@@ -30,6 +30,7 @@ A curated list of AI tools for music composition, generation, and analysis.
 - [Sonoteller](https://sonoteller.ai/) - Song analysis, lyrics analysis and music analysis.
 - [MuScriptor](https://github.com/muscriptor/muscriptor) - A model by Kyutai and Mirelo for transcribing multi-instrument recordings into MIDI and sheet music. #opensource
 
+- [CutHop](https://cuthop.com/beat-detector) - Free in-browser beat detector: upload a song to get its BPM and key, no account needed.
 ## AI music processors
 
 - [LANDR](https://www.landr.com/) - Samples, plugins, distribution and AI mastering engine.
